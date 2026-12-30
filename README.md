@@ -2,9 +2,8 @@ Get from Farmer 🌱
 
 About the Project
 
-Get from Farmer is a full-stack web application that connects farmers directly with customers. It helps farmers sell their agricultural products and allows customers to purchase fresh products easily.
-
-The platform also provides additional services like equipment rental, plant scanning, weather prediction, and delivery support.
+Developed a full-stack agricultural marketplace connecting farmers directly with customers, enabling agricultural product sales, equipment rentals and delivery support.
+Contributed to backend development, database connectivity, Razorpay payment integration and Gemini API-based plant scanning features during my Full Stack Developer Internship at Skandax Nexus.
 
 Features
 
